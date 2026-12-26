@@ -10,7 +10,7 @@ const Main = () => {
             Stock Predictor utilizes a neural network model to forecast stock
             prices by analyzing 100- and 200-day moving averages.
           </p>
-          <Button text="Login" class="btn-outline-info" />
+          <Button text="Login" class="btn-outline-info" url="Login" />
         </div>
       </div>
     </>
